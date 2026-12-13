@@ -8,8 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/wxalt/rbx-presence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rbx-presence-dark.svg"><img src="assets/project-rbx-presence-light.svg" width="49%" alt="rbx-presence"></picture></a>&nbsp;<a href="https://github.com/wxalt/Voicemeeter-Background"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-voicemeeter-background-dark.svg"><img src="assets/project-voicemeeter-background-light.svg" width="49%" alt="Voicemeeter-Background"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
