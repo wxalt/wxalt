@@ -4,7 +4,7 @@
 
 ### Hey, I'm Walt
 
-I make small Windows apps around Discord and music. Right now I'm working on **PreSync**.
+I make small Windows apps around Discord and music. Right now I'm working on **PreSync**, and I also made **Waver**, a music player.
 
 <p>
   <a href="https://presync.fun"><img src="presync.webp" width="100%" alt="PreSync. Your Discord. Your style. A free Windows 11 app that customizes your Discord Rich Presence for music, games and apps."></a>
@@ -25,8 +25,12 @@ I make small Windows apps around Discord and music. Right now I'm working on **P
 ### More projects
 
 <p>
-  <a href="https://github.com/wxalt/rbx-presence"><img src="rbx-presence.png" width="49%" alt="rbx-presence: shows the exact Roblox experience you are playing on Discord. Python, Windows."></a>
-  <a href="https://github.com/wxalt/Voicemeeter-Background"><img src="voicemeeter-background.png" width="49%" alt="Voicemeeter Background: an image or slideshow that follows your Voicemeeter window. Python, Windows."></a>
+  <a href="https://github.com/trywaver"><img src="waver.webp" width="100%" alt="Waver. Your music, word by word. A free music player for Windows with synced lyrics, real sound controls and your own library."></a>
+</p>
+
+<p>
+  <a href="https://github.com/wxalt/rbx-presence"><img src="rbx-presence.webp" width="49%" alt="rbx-presence: shows the exact Roblox experience you are playing on Discord. Python, Windows."></a>
+  <a href="https://github.com/wxalt/Voicemeeter-Background"><img src="voicemeeter-background.webp" width="49%" alt="Voicemeeter Background: an image or slideshow that follows your Voicemeeter window. Python, Windows."></a>
 </p>
 
 <p align="center">
