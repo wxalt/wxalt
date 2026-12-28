@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.webp" width="100%" alt="Walt, coder and music lover, building PreSync. A kitten walking in the snow.">
+  <img src="header.webp" width="100%" alt="Walt, coder and music lover, building PreSync. A kitten asleep, hugging its plush in front of a snowy mountain.">
 </p>
 
 ### Hey, I'm Walt
@@ -34,5 +34,5 @@ I make small Windows apps around Discord and music. Right now I'm working on **P
 </p>
 
 <p align="center">
-  <img src="footer.webp" width="100%" alt="Paw prints crossing the snow">
+  <img src="footer.webp" width="100%" alt="Snowy mountain">
 </p>
